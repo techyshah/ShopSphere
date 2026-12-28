@@ -1,0 +1,158 @@
+
+/* Dashboard Statistics */
+
+.pm-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin: 25px 0;
+}
+
+.pm-stat-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 20px;
+  background: #ffffff;
+  border: 1px solid #e8eaf0;
+  border-radius: 12px;
+}
+
+.pm-stat-icon {
+  width: 46px;
+  height: 46px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+}
+
+.pm-stat-icon.blue {
+  background: #eff6ff;
+  color: #2563eb;
+}
+
+.pm-stat-icon.purple {
+  background: #f5f3ff;
+  color: #7c3aed;
+}
+
+.pm-stat-icon.orange {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.pm-stat-icon.red {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+.pm-stat-card p {
+  margin: 0 0 5px;
+  color: #778094;
+  font-size: 13px;
+}
+
+.pm-stat-card h3 {
+  margin: 0;
+  font-size: 23px;
+  color: #172033;
+}
+
+/* Search and Filters */
+
+.pm-filters {
+  display: flex;
+  gap: 14px;
+  margin: 25px 0 12px;
+}
+
+.pm-search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  color: #778094;
+  background: #ffffff;
+}
+
+.pm-search input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px 0;
+  font-size: 14px;
+}
+
+.pm-filters select {
+  min-width: 180px;
+  padding: 12px;
+  border: 1px solid #dce2ec;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+}
+
+/* Product Count */
+
+.pm-count {
+  color: #778094;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.pm-empty {
+  padding: 30px;
+  text-align: center;
+  color: #778094;
+}
+
+/* Stock Badges */
+
+.pm-stock-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pm-stock-badge.in {
+  background: #ecfdf3;
+  color: #15803d;
+}
+
+.pm-stock-badge.low {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.pm-stock-badge.out {
+  background: #fef2f2;
+  color: #dc2626;
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .pm-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 550px) {
+  .pm-stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pm-filters {
+    flex-direction: column;
+  }
+
+  .pm-filters select {
+    width: 100%;
+  }
+}

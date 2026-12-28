@@ -1,0 +1,134 @@
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Navbar Container */
+.navbar-container {
+  width: 90%;
+  max-width: 1200px;
+  min-height: 75px;
+  margin: 0 auto;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+/* Logo */
+.navbar-logo {
+  font-size: 27px;
+  font-weight: 800;
+  color: #1f2937;
+  white-space: nowrap;
+}
+
+.navbar-logo span {
+  color: #2563eb;
+}
+
+/* Search */
+.navbar-search {
+  display: flex;
+  flex: 1;
+  max-width: 500px;
+  height: 42px;
+}
+
+.navbar-search input {
+  flex: 1;
+  min-width: 0;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+  outline: none;
+}
+
+.navbar-search input:focus {
+  border-color: #2563eb;
+}
+
+.navbar-search button {
+  padding: 0 20px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 0 6px 6px 0;
+  font-weight: 600;
+}
+
+.navbar-search button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Navigation Links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  white-space: nowrap;
+}
+
+.navbar-links a {
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #2563eb;
+}
+
+.cart-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background-color: #2563eb;
+  color: white;
+  font-size: 11px;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-wrap: wrap;
+    padding: 15px 0;
+    gap: 15px;
+  }
+
+  .navbar-search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: none;
+  }
+
+  .navbar-links {
+    gap: 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .navbar-logo {
+    font-size: 22px;
+  }
+
+  .navbar-links {
+    gap: 8px;
+  }
+
+  .navbar-links a {
+    font-size: 12px;
+  }
+}

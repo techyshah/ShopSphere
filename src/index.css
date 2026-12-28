@@ -1,0 +1,23 @@
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+main h1 {
+  font-size: 36px;
+  color: #1f2937;
+  margin-bottom: 12px;
+}
+
+main p {
+  color: #6b7280;
+  font-size: 17px;
+}
